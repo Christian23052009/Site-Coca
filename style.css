@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100vw;
+    height: 20vh;
+    background-color: black;
+    display: flex;
+}
+
+#imgH1 {
+    display: flex;
+    width: 220px;
+    height: 80px;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+
+#listH1 {
+    color: white;
+    display: flex;
+    font-size: 20px;
+    list-style: none;
+    gap: 15px;
+    margin-top: 75px;
+    margin-left: 1000px;
+}
+
+main {
+    display: flex;
+}
+
+
+
+#tituloM1 {
+    color: white;
+    margin-left: 30px;
+}
+
+#titulo2M1 {
+    color: red;
+    font-size: 120px;
+    margin-left: 30px;
+}
+
+#textM1 {
+    color: white;
+    margin-left: 30px;
+    font-size: 20px;
+}
+
+#B1 {
+    width: 125px;
+    height: 30px;
+    border-radius: 50px;
+    margin-left: 30px;
+    margin-top: 50px;
+    cursor: pointer;
+
+}
+
+#divB {
+    display: flex;
+    position: relative;
+    top: 15px;
+    left: 30px;
+}
+
+#b1 {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+
+#b2 {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+
+#b3 {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+
+
+}
+
+#divM1 {
+    width: 50vw;
+    height: 70vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+#divM2 {
+    width: 50vw;
+    height: 70vh;
+    background-color: black;
+}
+
+#coca1 {
+    width: 120px;
+    position: relative;
+    top: 360px;
+    left: 360px;
+    transform: rotate(-15deg);
+}
+
+#coca2 {
+    width: 150px;
+    position: relative;
+    top: 360px;
+    left: 360px;
+    transform: rotate(5deg);
+}
+
+#coca3 {
+    width: 150px;
+    position: relative;
+    top: 360px;
+    left: 360px;
+    transform: rotate(15deg);
+
+}
+
+#coca4 {
+    width: 150px;
+    position: relative;
+    top: 360px;
+    left: 370px;
+    transform: rotate(-15deg);
+}
+
+footer {
+    width: 100vw;
+    height: 10vh;
+    background-color: black;
+}
